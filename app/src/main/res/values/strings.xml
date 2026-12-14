@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chief</string>
+    <string name="wake_notif_title">Chief is listening</string>
+    <string name="wake_notif_body">Say "Hey Chief" to activate</string>
+    <string name="focus_notif_title">Focus Mode Active</string>
+    <string name="stay_focused">Stay focused</string>
+    <string name="chief_accessibility_desc">Chief uses accessibility to detect blocked apps for Focus Mode. It only reads the app name, never screen content.</string>
+</resources>

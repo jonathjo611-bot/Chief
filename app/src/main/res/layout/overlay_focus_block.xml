@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Full-screen system overlay shown when a blocked app is detected -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#EE050A12"
+    android:padding="32dp">
+
+    <TextView
+        android:id="@+id/tvIcon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎯"
+        android:textSize="64sp"
+        android:gravity="center" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Stay Focused"
+        android:textSize="32sp"
+        android:textColor="#E0F2FE"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Focus mode is active. This app is blocked."
+        android:textSize="15sp"
+        android:textColor="#94A3B8"
+        android:gravity="center"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btnOverride"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Override (hold)"
+        android:textColor="#94A3B8"
+        android:background="@android:color/transparent"
+        android:layout_marginTop="48dp"
+        android:textSize="13sp" />
+
+</LinearLayout>

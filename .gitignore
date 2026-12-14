@@ -1,0 +1,17 @@
+# Gradle / Android build output
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Large downloads (see SETUP.md - fetch these yourself)
+app/src/main/assets/vosk-model-small-en/
+app/libs/*.aar
